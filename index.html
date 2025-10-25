@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Nama Perusahaan Anda] - Company Profile</title>
+    
+    <style>
+        /* Reset Dasar & Font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth; /* Efek scroll halus */
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* Utility */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigasi */
+        header {
+            background: #ffffff;
+            color: #333;
+            padding: 1rem 0;
+            position: fixed; /* Tetap di atas saat scroll */
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e0e0e0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2a2a2a;
+            text-decoration: none;
+        }
+        header nav ul {
+            list-style: none;
+            display: flex;
+        }
+        header nav li {
+            margin-left: 25px;
+        }
+        header nav a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        header nav a:hover {
+            color: #007bff;
+        }
+
+        /* Bagian (Sections) */
+        section {
+            padding: 6rem 0 2rem; /* Padding atas untuk memberi ruang dari header */
+        }
+        section h1, section h2 {
+            margin-bottom: 1.5rem;
+            text-align: center;
+            color: #2a2a2a;
+        }
+
+        /* Section: Home (Hero) */
+        #home {
+            background: #f0f4f8;
+            padding-top: 10rem; /* Padding lebih besar untuk hero */
+            text-align: center;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #home h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        #home p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+        .cta-button {
+            background: #007bff;
+            color: #ffffff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        .cta-button:hover {
+            background: #0056b3;
+        }
+
+        /* Section: Layanan (Services) */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 2rem;
+        }
+        .service-item {
+            background: #ffffff;
+            padding: 2rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+        .service-item h3 {
+            margin-bottom: 1rem;
+            color: #007bff;
+        }
+
+        /* Section: Kontak (Contact) */
+        .contact-content {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .contact-info, .contact-form {
+            flex: 1;
+        }
+        .contact-info p {
+            margin-bottom: 1rem;
+        }
+        form .form-group {
+            margin-bottom: 1rem;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+        form button {
+            background: #2a2a2a;
+            color: #ffffff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+        form button:hover {
+            background: #444;
+        }
+        #form-status {
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: #f4f4f4;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#home" class="logo">[Nama Perusahaan]</a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="container">
+                <h1>Selamat Datang di [Nama Perusahaan Anda]</h1>
+                <p>[Slogan atau tagline singkat perusahaan Anda di sini]</p>
+                <a href="#contact" class="cta-button">Hubungi Kami Sekarang</a>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2>Tentang Kami</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+                [Tuliskan paragraf singkat tentang perusahaan Anda di sini. Jelaskan apa yang Anda lakukan, 
+                misi Anda, dan mengapa pelanggan harus memilih Anda. Buat singkat dan jelas.]
+            </p>
+        </section>
+
+        <section id="services" class="container">
+            <h2>Layanan Kami</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>Layanan 1</h3>
+                    <p>[Deskripsi singkat tentang layanan pertama yang Anda tawarkan.]</p>
+                </div>
+                <div class="service-item">
+                    <h3>Layanan 2</h3>
+                    <p>[Deskripsi singkat tentang layanan kedua yang Anda tawarkan.]</p>
+                </div>
+                <div class="service-item">
+                    <h3>Layanan 3</h3>
+                    <p>[Deskripsi singkat tentang layanan ketiga yang Anda tawarkan.]</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <p><strong>Alamat:</strong> [Alamat Lengkap Perusahaan Anda]</p>
+                    <p><strong>Email:</strong> [Email Anda@perusahaan.com]</p>
+                    <p><strong>Telepon:</strong> [+62 123 4567 890]</p>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contact-form" action="IS_PLACEHOLDER_URL" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nama</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit">Kirim Pesan</button>
+                    </form>
+                    <p id="form-status"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 [Nama Perusahaan Anda]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Mencegah submit standar
+
+            // Ganti URL 'action' di tag <form> dengan URL endpoint Anda.
+            // Contoh di bawah ini menggunakan Formspree (layanan gratis)
+            // 1. Buat akun di formspree.io
+            // 2. Buat form baru dan dapatkan URL endpointnya
+            // 3. Ganti 'IS_PLACEHOLDER_URL' di HTML dengan URL Anda.
+            // Contoh: "https://formspree.io/f/xvqwnqyr"
+
+            if (form.action === 'IS_PLACEHOLDER_URL') {
+                formStatus.textContent = 'Harap ganti URL action di kode HTML form!';
+                formStatus.style.color = 'red';
+                return;
+            }
+
+            const formData = new FormData(form);
+            formStatus.textContent = 'Mengirim...';
+            formStatus.style.color = 'gray';
+
+            fetch(form.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    formStatus.textContent = 'Terima kasih! Pesan Anda telah terkirim.';
+                    formStatus.style.color = 'green';
+                    form.reset(); // Kosongkan form
+                } else {
+                    response.json().then(data => {
+                        if (Object.hasOwn(data, 'errors')) {
+                            formStatus.textContent = data["errors"].map(error => error["message"]).join(", ");
+                        } else {
+                            formStatus.textContent = 'Oops! Terjadi kesalahan saat mengirim pesan.';
+                        }
+                        formStatus.style.color = 'red';
+                    })
+                }
+            }).catch(error => {
+                formStatus.textContent = 'Oops! Terjadi kesalahan jaringan.';
+                formStatus.style.color = 'red';
+            });
+        });
+    </script>
+
+</body>
+</html>
